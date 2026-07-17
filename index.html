@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>単価比較アプリ</title>
+    <!-- CSS（デザイン）を読み込む -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>単価比較</h1>
+    <p>100gあたりの価格でどっちがお得か計算します</p>
+
+    <!-- 商品Aの入力欄 -->
+    <div class="card card-A">
+        <h2>商品A</h2>
+        <p style="text-align:left;">値段(円)</p>
+        <input type="number" id="priceA" value="130">
+        <p style="text-align:left;">重さ(g)</p>
+        <input type="number" id="weightA" value="500">
+    </div>
+
+    <!-- 商品Bの入力欄 -->
+    <div class="card card-B">
+        <h2>商品B</h2>
+        <p style="text-align:left;">値段(円)</p>
+        <input type="number" id="priceB" value="140">
+        <p style="text-align:left;">重さ(g)</p>
+        <input type="number" id="weightB" value="800">
+    </div>
+
+    <!-- 計算結果を表示する場所 -->
+    <div class="card result-box">
+        <button id="calcBtn">計算する</button>
+        <p id="resultText" style="margin-top: 15px;">数値を入力して計算ボタンを押してください</p>
+    </div>
+
+    <!-- JavaScriptを読み込む -->
+    <script src="script.js"></script>
+
+</body>
+</html>
